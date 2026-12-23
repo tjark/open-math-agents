@@ -1,0 +1,48 @@
+21:34:38 disk use: free 78287MB; base/.git 1412MB; slots .git 0MB (packs base 1, old 0=0MB private 0=0MB; loose 0=0MB); work 0MB; largest other: /home/runner/work/open-math-agents/open-math-agents/flaghold=75 /home/runner/work/open-math-agents/open-math-agents/writer-copy.4z9gt4VS=1445 /home/runner/work/open-math-agents/open-math-agents/base=8083 
+21:44:44 disk use: free 29306MB; base/.git 1431MB; slots .git 2913MB (packs base 1, old 0=0MB private 2=10MB; loose 1485=675MB); work 4MB; largest other: /home/runner/work/open-math-agents/open-math-agents/writer-sparse=2581 /home/runner/work/open-math-agents/open-math-agents/backlog=8083 /home/runner/work/open-math-agents/open-math-agents/base=8113 
+21:54:46 disk use: free 21167MB; base/.git 1414MB; slots .git 3734MB (packs base 1, old 1=1375MB private 17=118MB; loose 3886=1167MB); work 6MB; largest other: /home/runner/work/open-math-agents/open-math-agents/backlog=2291 /home/runner/work/open-math-agents/open-math-agents/writer-sparse=2581 /home/runner/work/open-math-agents/open-math-agents/base=8090 
+22:04:49 disk use: free 15577MB; base/.git 1463MB; slots .git 3864MB (packs base 1, old 1=1375MB private 38=435MB; loose 2081=978MB); work 8MB; largest other: /home/runner/work/open-math-agents/open-math-agents/writer-sparse=2581 /home/runner/work/open-math-agents/open-math-agents/backlog=8090 /home/runner/work/open-math-agents/open-math-agents/base=8151 
+22:14:51 disk use: free 13629MB; base/.git 1742MB; slots .git 5915MB (packs base 1, old 1=1375MB private 41=545MB; loose 4563=1527MB); work 9MB; largest other: /home/runner/work/open-math-agents/open-math-agents/writer-sparse=2581 /home/runner/work/open-math-agents/open-math-agents/backlog=8180 /home/runner/work/open-math-agents/open-math-agents/base=8859 
+22:24:52 disk use: free 13895MB; base/.git 1461MB; slots .git 6746MB (packs base 2, old 2=2763MB private 16=127MB; loose 4992=1387MB); work 7MB; largest other: /home/runner/work/open-math-agents/open-math-agents/writer-sparse=2581 /home/runner/work/open-math-agents/open-math-agents/base=8162 /home/runner/work/open-math-agents/open-math-agents/backlog=8180 
+22:35:07 disk use: free 14910MB; base/.git 1499MB; slots .git 5522MB (packs base 2, old 1=1388MB private 40=337MB; loose 4382=1290MB); work 4MB; largest other: /home/runner/work/open-math-agents/open-math-agents/writer-sparse=2581 /home/runner/work/open-math-agents/open-math-agents/backlog=8180 /home/runner/work/open-math-agents/open-math-agents/base=8205 
+22:44:56 disk use: free 13337MB; base/.git 1452MB; slots .git 5636MB (packs base 2, old 3=2783MB private 47=440MB; loose 4501=1335MB); work 6MB; largest other: /home/runner/work/open-math-agents/open-math-agents/writer-sparse=2581 /home/runner/work/open-math-agents/open-math-agents/base=8161 /home/runner/work/open-math-agents/open-math-agents/backlog=8215 
+dedicated writer credits: 0/0 acknowledged
+22:50:32 budget (App token, limit 15000): core 14292, graphql 9691, queue 0, busy 26/44
+22:50:32 review disk: 13344 MB free, checkout budget 45
+22:50:32 budget pace: 0 calls/min, 35 min to reset, slots allowed 44
+22:50:35 refresh: fetch of main failed (exit 128), base kept at c0e28fcd0
+22:50:35 refresh: failed (code 2), retried in 30s
+dedicated writer credits: 0/0 acknowledged
+22:50:48 budget (App token, limit 15000): core 14290, graphql 9690, queue 51, busy 0/44
+22:50:48 review disk: 13304 MB free, checkout budget 45
+22:50:48 budget pace: 2 calls/min, 35 min to reset, slots allowed 44
+dedicated writer credits: 0/0 acknowledged
+22:51:02 budget (App token, limit 15000): core 14284, graphql 9688, queue 51, busy 0/44
+22:51:02 review disk: 13309 MB free, checkout budget 45
+22:51:02 budget pace: 9 calls/min, 35 min to reset, slots allowed 44
+22:51:11 refresh: main read in the background in 5s from a slot
+22:51:12 merger: prepared sparse checkout for slot 2
+22:51:12 merger: prepared sparse checkout for slot 1
+22:51:14 merger: prepared sparse checkout for slot 3
+22:51:17 budget (App token, limit 15000): core 14277, graphql 9688, queue 64, busy 0/44
+22:51:17 review disk: 13298 MB free, checkout budget 45
+22:51:17 budget pace: 15 calls/min, 34 min to reset, slots allowed 44
+22:51:19 intake: written 1 of 3
+taken batches: list/1798064996 could not be fetched
+dedicated writer credits: 0/0 acknowledged
+22:51:30 pending: published {"items":960,"prs":29224}
+22:51:32 budget (App token, limit 15000): core 14250, graphql 9685, queue 64, busy 3/44
+22:51:32 review disk: 13204 MB free, checkout budget 45
+22:51:32 budget pace: 46 calls/min, 34 min to reset, slots allowed 44
+dedicated writer credits: 0/0 acknowledged
+22:51:44 credit retry pass: 789 waiting, 30 attempted: step_not_registered_yet=27 ok=3
+22:51:47 budget (App token, limit 15000): core 14242, graphql 9683, queue 62, busy 3/44
+22:51:47 review disk: 13204 MB free, checkout budget 45
+22:51:48 budget pace: 41 calls/min, 34 min to reset, slots allowed 44
+dedicated writer credits: 0/0 acknowledged
+22:52:02 budget (App token, limit 15000): core 14240, graphql 9683, queue 62, busy 3/44
+22:52:02 review disk: 13203 MB free, checkout budget 45
+22:52:02 budget pace: 30 calls/min, 34 min to reset, slots allowed 44
+22:52:04 merger: prepared sparse checkout for slot 5
+22:52:04 merger: prepared sparse checkout for slot 4
+22:52:06 merger: prepared sparse checkout for slot 6
